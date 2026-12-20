@@ -1,0 +1,1 @@
+Kiber Akademiya Android project. APK is built automatically with GitHub Actions.
